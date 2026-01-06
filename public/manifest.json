@@ -1,0 +1,17 @@
+{
+  "name": "HappyTrack",
+  "short_name": "HappyTrack",
+  "description": "Track the moments that make you happy.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c816c",
+  "theme_color": "#0c816c",
+  "icons": [
+    {
+      "src": "/vercel.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    # Bind only to localhost on host port 3437 to avoid conflicts with system nginx
+    ports:
+      - "127.0.0.1:3437:3000"
+    expose:
+      - "3000"
+    # If you prefer a different host port, change the first part of the mapping above (e.g. "127.0.0.1:8080:3000").
